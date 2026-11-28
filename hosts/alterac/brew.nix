@@ -22,7 +22,6 @@
       casks = [
         # "abue-ammar/tinycast/tinycast"
         "aerz/tap/kaygan"
-        "fif7y/tap/dimble"
       ];
     };
 
@@ -46,12 +45,6 @@
         repo = "homebrew-tap";
         rev = "3e4824c12760129053cd797824587eda36e44c08";
         sha256 = "1ffd7pnyvd9albn7lzwbjz1cxmhfil787szwdzxylcf83mxa894b";
-      };
-      "fif7y/homebrew-tap" = pkgs.fetchFromGitHub {
-        owner = "fif7y";
-        repo = "homebrew-tap";
-        rev = "61013a83e9e91b10119f5d589a2cb8aabeaa05c5";
-        sha256 = "0zjgvhr75x2ijqpy4phg5vf6b72xw4209rpw2nqbll46wq9yyh6i";
       };
       # "abue-ammar/homebrew-tinycast" = pkgs.fetchFromGitHub {
       #   owner = "abue-ammar";
@@ -104,7 +97,7 @@
       "betterdisplay"
       "bluesnooze"
       "brave-browser"
-      "fif7y/tap/dimble"
+      "dimble"
       "helium-browser"
       "imageoptim"
       "telegram-desktop"
