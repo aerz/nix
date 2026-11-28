@@ -20,8 +20,8 @@
         "anomalyco/tap/opencode-v2"
       ];
       casks = [
-        # "abue-ammar/tinycast/tinycast"
         "aerz/tap/kaygan"
+        # "shobhit99/tap/supercmd"
       ];
     };
 
@@ -46,18 +46,18 @@
         rev = "3e4824c12760129053cd797824587eda36e44c08";
         sha256 = "1ffd7pnyvd9albn7lzwbjz1cxmhfil787szwdzxylcf83mxa894b";
       };
-      # "abue-ammar/homebrew-tinycast" = pkgs.fetchFromGitHub {
-      #   owner = "abue-ammar";
-      #   repo = "homebrew-tinycast";
-      #   rev = "77318c3a2350675256c28a2cf3f63f6c884c2c98";
-      #   sha256 = "03a8iamihmf5g1pn7qg1ahircn9saxlnajcs2jfx2pg4gimipsrr";
-      # };
       "anomalyco/homebrew-tap" = pkgs.fetchFromGitHub {
         owner = "anomalyco";
         repo = "homebrew-tap";
         rev = "11e77a053782b2b6d77c7ce77b89c198199bfb8e";
         sha256 = "108rl84d07ym4ka73zxsk0j1ky1nkrbci3cy2pp3g28axcrnk4m8";
       };
+      # "shobhit99/homebrew-tap" = pkgs.fetchFromGitHub {
+      #   owner = "shobhit99";
+      #   repo = "homebrew-tap";
+      #   rev = "bdacf5add0d5d17ddfcfdbc4272f07bef32281bf";
+      #   sha256 = "06rmzsjva437xlghxvnn9xxdssdrxx48wi5f8qrqwz3sg961payl";
+      # };
     };
   };
 
@@ -90,7 +90,6 @@
     ];
 
     casks = [
-      # "abue-ammar/tinycast/tinycast"
       "codex"
       "antinote"
       "aerz/tap/kaygan"
@@ -115,6 +114,7 @@
       "kitty"
       "numi"
       "raycast"
+      # "shobhit99/tap/supercmd"
       "shichizip-zs"
       "shottr"
       "syncthing-app"
