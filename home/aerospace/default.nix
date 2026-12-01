@@ -39,6 +39,7 @@ in {
       on-focused-monitor-changed = ["move-mouse monitor-lazy-center"];
       automatically-unhide-macos-hidden-apps = false;
       persistent-workspaces = [
+        "A"
         "B"
         "E"
         "G"
@@ -54,6 +55,7 @@ in {
         "0"
       ];
       workspace-to-monitor-force-assignment = {
+        "A" = "secondary";
         "9" = "secondary";
         "0" = "secondary";
         "G" = "secondary";
@@ -89,6 +91,7 @@ in {
         alt-ctrl-k = "move --boundaries all-monitors-outer-frame up";
         alt-ctrl-l = "move --boundaries all-monitors-outer-frame right";
         # workspace
+        alt-ctrl-a = "workspace A";
         alt-ctrl-b = "workspace B";
         alt-ctrl-e = "workspace E";
         alt-ctrl-g = "workspace G";
@@ -181,6 +184,21 @@ in {
             "pro.betterdisplay.BetterDisplay"
             "com.jordanbaird.Ice"
             "com.tw93.MoleApp"
+          ]
+        )
+        ++ (
+          lib.map (x: {
+            "if".app-id = x;
+            run = "move-node-to-workspace A";
+          }) [
+            "ai.commandcode.desktop"
+            "ai.opencode.desktop"
+            "anomaly.opencode-rune"
+            "com.deepseek.dsh"
+            "com.google.antigravity"
+            "com.google.antigravity-ide"
+            "com.openai.codex"
+            "com.t3tools.t3code"
           ]
         )
         ++ [
