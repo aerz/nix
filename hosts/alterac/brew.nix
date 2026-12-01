@@ -94,7 +94,6 @@
       "antinote"
       "aerz/tap/kaygan"
       "betterdisplay"
-      "bluesnooze"
       "brave-browser"
       "clop"
       "dimble"

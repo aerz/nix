@@ -13,7 +13,6 @@
 # @raycast.description Launch apps for desktop mode
 
 open -a "Kaygan" && \
-open -a "Bluesnooze" && \
 open -a "BetterDisplay"
 
 echo "All workstation apps launched"
