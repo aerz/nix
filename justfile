@@ -23,6 +23,18 @@ update:
 update-sources:
     fd -e nix -x update-nix-fetchgit -v
 
+update-octarine:
+    #!/usr/bin/env bash
+    set -euo pipefail
+    version=$(curl -fsSL https://octarine.app/releases/cli/latest.txt | tr -d '[:space:]')
+    url="https://octarine.app/releases/cli/${version}/octarine-cli-v${version}-aarch64-apple-darwin.tar.gz"
+    hash=$(nix store prefetch-file --hash-type sha256 --json "$url" | jq -r .hash)
+    sed -i '' -E \
+      -e "s|version = \"[^\"]+\";|version = \"${version}\";|" \
+      -e "s|hash = \"[^\"]+\";|hash = \"${hash}\";|" \
+      overlays/octarine.nix
+    printf 'octarine %s\n%s\n' "$version" "$hash"
+
 clean:
     nix flake check --no-build
 
