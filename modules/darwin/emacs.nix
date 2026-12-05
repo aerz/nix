@@ -21,8 +21,8 @@ in {
       "d12frosted/homebrew-emacs-plus" = pkgs.fetchFromGitHub {
         owner = "d12frosted";
         repo = "homebrew-emacs-plus";
-        rev = "a71a8c148c3b64f68d2b48f9dff64586fc1c97ec";
-        sha256 = "0q4x7f3n427jbwicz0gq851yhd8ni657spga48m0q7z8bbj0dwjl";
+        rev = "eb5ab5674faea95692c5adb5384c4a57e9fca3d9";
+        sha256 = "0ac6x216jfx5i8dw37jh0mf25f07sb602hwvm9ajpyal1ayy9wmh";
       };
     };
   };
