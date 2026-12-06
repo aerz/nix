@@ -1,6 +1,6 @@
 _final: prev: {
-  octarine = prev.stdenvNoCC.mkDerivation rec {
-    pname = "octarine";
+  octarine-cli = prev.stdenvNoCC.mkDerivation rec {
+    pname = "octarine-cli";
     version = "0.5.0";
 
     src = prev.fetchurl {

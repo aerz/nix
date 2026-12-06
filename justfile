@@ -32,8 +32,8 @@ update-octarine:
     sed -i '' -E \
       -e "s|version = \"[^\"]+\";|version = \"${version}\";|" \
       -e "s|hash = \"[^\"]+\";|hash = \"${hash}\";|" \
-      overlays/octarine.nix
-    printf 'octarine %s\n%s\n' "$version" "$hash"
+      overlays/octarine-cli.nix
+    printf 'octarine-cli %s\n%s\n' "$version" "$hash"
 
 clean:
     nix flake check --no-build

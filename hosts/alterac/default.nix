@@ -62,7 +62,7 @@
     charm-freeze
     exiftool
     defaultbrowser
-    octarine
+    octarine-cli
 
     # dev
     broot
