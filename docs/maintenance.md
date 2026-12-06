@@ -49,7 +49,7 @@ See the [Nixd documentation](https://docs.determinate.systems/determinate-nixd/)
 ## Octarine CLI
 
 The CLI is a proprietary, prebuilt `aarch64-darwin` binary provided by the
-[Octarine overlay](../overlays/octarine.nix). Its ad-hoc signature requires
+[Octarine overlay](../overlays/octarine-cli.nix). Its ad-hoc signature requires
 `dontStrip = true`. Update the version and hash with `just update-octarine`.
 Do not run `octarine update`: the Nix store is read-only. Remove any
 `~/.local/bin/octarine` left by the vendor installer so it cannot shadow the
