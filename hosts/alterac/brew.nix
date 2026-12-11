@@ -31,14 +31,14 @@
       "homebrew/homebrew-core" = pkgs.fetchFromGitHub {
         owner = "homebrew";
         repo = "homebrew-core";
-        rev = "09d5f996cd3924315bc9211a8770f350aaa94028";
-        sha256 = "1hk55szq7wkjkb3ps8gsd8q7fpirm3rbpxc1azbixl51hdj5q1w4";
+        rev = "a5eefc956c1305de891320b1b735f3c30f3f15ac";
+        sha256 = "0zkb0sdqc8yyj9anw0nlglqq524s3iz6z1gmvsbxyk888zsf2aq9";
       };
       "homebrew/homebrew-cask" = pkgs.fetchFromGitHub {
         owner = "homebrew";
         repo = "homebrew-cask";
-        rev = "af4c10bd000660b18985700bf76fb555fe148de5";
-        sha256 = "11pm7bcfcr9hhmp05d4chfnk9hs13q75d5aqy3m8w42s6cidm5j0";
+        rev = "162748dc8c726a75bda15edfbc62e5e09a71cf69";
+        sha256 = "0n9w9h8nmln8z2w9n00lrzdhky79fssvp29q7zsc572mni3ahdph";
       };
       "aerz/homebrew-tap" = pkgs.fetchFromGitHub {
         owner = "aerz";
@@ -49,8 +49,8 @@
       "anomalyco/homebrew-tap" = pkgs.fetchFromGitHub {
         owner = "anomalyco";
         repo = "homebrew-tap";
-        rev = "0a387923d61aaa6a18955425fd1a11328cf30c83";
-        sha256 = "1xp9bqsaxlwx70lpqfbkyfbfid2jck4rscx79jz8shc301za49r3";
+        rev = "ff1d89b5ef828ac8ed6b1be733a8b66922879bff";
+        sha256 = "0fji1cj80ydvz0hmkgp54xhqmdyjl8bpzavp7cfbp0jnk0qrfxky";
       };
       # "shobhit99/homebrew-tap" = pkgs.fetchFromGitHub {
       #   owner = "shobhit99";

@@ -31,8 +31,8 @@
         src = pkgs.fetchFromGitHub {
           owner = "jorgebucaran";
           repo = "autopair.fish";
-          rev = "4d1752ff5b39819ab58d7337c69220342e9de0e2";
-          sha256 = "0l2g922gwjd64ar41j7cp09vvvrs30ha55b85nidni4i4bbfvpda";
+          rev = "b9aaa204cbcacb8f97ab1c07b9773f864947bd85";
+          sha256 = "0bapgm6s0kkvd62xyfh62yhj2jfpyyzfxar2l85d0jzs89jl0w4b";
         };
       }
     ];
