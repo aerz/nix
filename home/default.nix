@@ -21,6 +21,7 @@
     ./navi
     ./direnv.nix
     ./gpg.nix
+    ./uv.nix
     ./git.nix
     ./tmux.nix
     ./prompts/oh-my-posh
