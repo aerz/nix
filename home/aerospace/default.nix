@@ -193,11 +193,12 @@ in {
           }) [
             "ai.commandcode.desktop"
             "ai.opencode.desktop"
-            "anomaly.opencode-rune"
+            "ai.opencode.desktop.dev"
             "com.deepseek.dsh"
             "com.google.antigravity"
             "com.google.antigravity-ide"
             "com.openai.codex"
+            "com.stablyai.orca"
             "com.t3tools.t3code"
           ]
         )
