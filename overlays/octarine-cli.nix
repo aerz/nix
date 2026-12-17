@@ -1,11 +1,11 @@
 _final: prev: {
   octarine-cli = prev.stdenvNoCC.mkDerivation rec {
     pname = "octarine-cli";
-    version = "0.5.0";
+    version = "0.7.0";
 
     src = prev.fetchurl {
       url = "https://octarine.app/releases/cli/${version}/octarine-cli-v${version}-aarch64-apple-darwin.tar.gz";
-      hash = "sha256-5qnBdi6iPeA/TEwJHOyZnUPMoAQr6wrcMl+pg+UXkcU=";
+      hash = "sha256-HgqDzYGOWI5MypoWLX/q82km4mfS/oFO67gv7DwADLM=";
     };
 
     sourceRoot = ".";
